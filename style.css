@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.tariffs {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.tariffs h1 {
+  font-size: 32px;
+  color: #111;
+  margin-bottom: 40px;
+}
+
+.tariff-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.tariff-card {
+  width: 300px;
+  background: #fff;
+  border: 3px solid #ff4081;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.tariff-card:hover {
+  transform: translateY(-6px);
+}
+
+.tariff-card h2 {
+  color: #ff0080;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.tariff-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.price {
+  font-size: 20px;
+  color: #000;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.info {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.info.pink {
+  background: #ffe4f0;
+}
+
+.info.blue {
+  background: #e8f4ff;
+}
+
+button {
+  background: #ff4081;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #e60073;
+}
